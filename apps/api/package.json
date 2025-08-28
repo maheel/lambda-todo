@@ -1,0 +1,45 @@
+{
+  "name": "@acme/api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "serverless offline",
+    "build": "serverless package",
+    "deploy-ts": "TS_NODE_PROJECT=.ts-node-config.json serverless deploy",
+    "deploy": "serverless deploy",
+    "remove": "serverless remove",
+    "clean": "rimraf .serverless .esbuild",
+    "dynamodb:install": "serverless dynamodb install",
+    "dynamodb:start": "serverless dynamodb start --migrate"
+  },
+  "dependencies": {
+    "@acme/types": "workspace:*",
+    "@aws-sdk/client-apigatewaymanagementapi": "^3.600.0",
+      "@aws-sdk/client-kinesis": "^3.600.0",
+    "@aws-sdk/client-dynamodb": "^3.600.0",
+    "@aws-sdk/client-eventbridge": "^3.600.0",
+    "@aws-sdk/lib-dynamodb": "^3.600.0",
+    "@aws-sdk/util-dynamodb": "^3.600.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@serverless/typescript": "^3.0.0",
+    "@types/aws-lambda": "^8.10.133",
+    "@types/node": "^20.12.7",
+    "@types/uuid": "^9.0.7",
+    "rimraf": "^5.0.5",
+    "serverless": "^3.38.0",
+    "serverless-dynamodb-local": "^0.2.40",
+    "serverless-esbuild": "^1.50.0",
+    "serverless-offline": "^12.0.4",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "volta": {
+    "node": "18.x"
+  }
+}

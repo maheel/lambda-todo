@@ -1,0 +1,11 @@
+node_modules
+dist
+.build
+.serverless
+.esbuild
+.env
+.DS_Store
+.vscode
+coverage
+.pnpm-store
+pnpm-lock.yaml

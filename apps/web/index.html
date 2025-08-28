@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>TODO App</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; background: #0b1020; color: #e8eaf6; }
+      .container { max-width: 840px; margin: 0 auto; padding: 24px; }
+      .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 16px; backdrop-filter: blur(6px); }
+      input, button { font: inherit; }
+      input[type="text"] { width: 100%; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(0,0,0,0.2); color: inherit; outline: none; }
+      input[type="text"]::placeholder { color: rgba(255,255,255,0.6); }
+      button.primary { padding: 10px 14px; border-radius: 8px; border: 0; background: linear-gradient(135deg, #5a67d8, #7f9cf5); color: white; cursor: pointer; }
+      h1 { font-size: 28px; margin: 0 0 12px; }
+      .muted { color: rgba(255,255,255,0.7); margin-bottom: 24px; }
+      ul { list-style: none; padding: 0; margin: 0; }
+      li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px dashed rgba(255,255,255,0.1); }
+      .badge { font-size: 12px; padding: 4px 8px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.2); }
+      .row { display: flex; gap: 12px; }
+      .row > * { flex: 1; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
